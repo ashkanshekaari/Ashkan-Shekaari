@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./banner_ashkan_shekaari.png" width="100%" alt="Ashkan Shekaari">
+</p>
+
+
 # Ashkan-Shekaari
 About Me
 
