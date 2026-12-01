@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner_ashkan_shekaari.png" width="100%" alt="Ashkan Shekaari">
+  <img src="./banner.png" width="100%" alt="Ashkan Shekaari">
 </p>
 
 
