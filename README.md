@@ -3,7 +3,6 @@
 </p>
 
 
-# Ashkan-Shekaari
 About Me
 
 # Ashkan Shekaari
